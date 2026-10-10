@@ -1,6 +1,11 @@
 const NOTES = [
   {
     date: 'September 2026',
+    title: 'Custom whiteboard templates',
+    desc: 'Save any whiteboard, including drawings, sticky notes, and columns, as your own template and load it into any future meeting. Starter templates are included: Kanban, Retro, SWOT, Brainstorm, and Pros/Cons.',
+  },
+  {
+    date: 'September 2026',
     title: 'Shared whiteboard with Kanban',
     desc: 'Draw, write, and brainstorm together during a meeting. Add sticky notes, drag them across a To Do / In Progress / Done board — and every participant reads the notes in their own language, automatically.',
   },
@@ -11,7 +16,7 @@ const NOTES = [
   },
   {
     date: 'September 2026',
-    title: 'AI meeting notes',
+    title: 'Automatic meeting notes',
     desc: 'When the host ends a meeting, TalkBridge turns the multilingual conversation into a summary, key points, decisions, and action items — emailed to the host and saved under Past Meetings.',
   },
   {

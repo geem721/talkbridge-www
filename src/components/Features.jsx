@@ -25,7 +25,7 @@ const FEATURES = [
   },
   {
     title: 'Business Meetings',
-    desc: 'Multi-party, host-managed video meetings with live translated captions, screen share, polls, reactions, a shared whiteboard, and AI meeting notes — built for real work.',
+    desc: 'Multi-party, host-managed video meetings with live translated captions, screen share, polls, reactions, a shared whiteboard, and automatic meeting notes — built for real work.',
     img: meetingsImg,
   },
   {

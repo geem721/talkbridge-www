@@ -30,7 +30,8 @@ export default function About() {
           has led, collaborated on, or owned, his standard has never changed: deliver quality results that hold up.
         </p>
         <p>
-          TalkBridge is the latest of his ideas brought to life. We believe it can make a real difference for people
+          Greg speaks a little Spanish himself, and he believes bridging language barriers is a key part of
+          resolving communication barriers worldwide. TalkBridge is the latest of his ideas brought to life. We believe it can make a real difference for people
           everywhere who need to be understood across a language barrier.
         </p>
 
