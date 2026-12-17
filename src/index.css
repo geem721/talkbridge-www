@@ -280,3 +280,17 @@ a { color: inherit; text-decoration: none; }
 .contact-row a { color: var(--accent); text-decoration: none; font-weight: 500; }
 .contact-row a:hover { text-decoration: underline; }
 .footer-links { display: flex; gap: 20px; }
+
+/* pricing-v2 */
+.pricing-toggle-wrap { text-align: center; margin: -16px 0 32px; }
+.billing-toggle { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: 999px; }
+.billing-toggle button { border: 0; background: transparent; color: var(--text-dim); font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 999px; cursor: pointer; }
+.billing-toggle button.active { background: var(--accent); color: #fff; }
+.billing-save { font-size: 0.72rem; font-weight: 500; margin-left: 6px; opacity: 0.85; }
+.pricing-sub { color: var(--text-dim); font-size: 0.85rem; margin-bottom: 16px; min-height: 1.2em; }
+.pricing-includes { max-width: 860px; margin: 48px auto 0; text-align: center; }
+.pricing-includes h3 { font-size: 1.25rem; margin-bottom: 16px; }
+.pricing-includes ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; }
+.pricing-includes li { border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; color: var(--text-dim); }
+.pricing-fineprint { text-align: center; color: var(--text-dim); font-size: 0.8rem; margin-top: 24px; }
+.topups .topup-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
